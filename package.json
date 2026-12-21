@@ -36,11 +36,11 @@
     "fmt:fix": "biome format --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.5",
-    "@changesets/cli": "^3.0.3",
-    "@types/node": "26.6.6",
+    "@biomejs/biome": "2.6.11",
+    "@changesets/cli": "^3.2.0",
+    "@types/node": "26.6.12",
     "svgo": "4.1.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2"
   },
   "engines": {
